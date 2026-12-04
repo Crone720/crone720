@@ -5,7 +5,7 @@
 </p>
 
 <div align="center">
-<img src="https://i.pinimg.com/originals/7c/88/67/7c88674efa0777c218608d67d3a9d322.jpg" width="1000" style="border-radius: 50%; border: 3px solid #f0f0f0; box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);" />
+<img src="/fdb48b566d870d6181bb5e9f3e5eb4ca.jpg" width="1000" style="border-radius: 50%; border: 3px solid #f0f0f0; box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);" />
 
 # 
 
